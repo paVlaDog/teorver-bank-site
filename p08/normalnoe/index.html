@@ -1,0 +1,2727 @@
+
+<!doctype html>
+<html lang="ru" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Закрытый банк задач по теории вероятностей">
+      
+      
+        <meta name="author" content="Практики теорвера">
+      
+      
+        <link rel="canonical" href="https://pavladog.github.io/teorver-bank-site/p08/normalnoe/">
+      
+      
+        <link rel="prev" href="../eksponencialnoe/">
+      
+      
+        <link rel="next" href="../koshi/">
+      
+      
+        
+      
+      
+      <link rel="icon" href="../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.2">
+    
+    
+      
+        <title>Нормальное - Теорвер — банк задач</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
+      
+        
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+      <link rel="stylesheet" href="https://unpkg.com/katex@0/dist/katex.min.css">
+    
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#_1" class="md-skip">
+          Перейти к содержанию
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+  
+
+<header class="md-header md-header--shadow" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Верхний колонтитул">
+    <a href="../.." title="Теорвер — банк задач" class="md-header__button md-logo" aria-label="Теорвер — банк задач" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Теорвер — банк задач
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              Нормальное
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: light)" data-md-color-scheme="default" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Тёмная тема"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Тёмная тема" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="(prefers-color-scheme: dark)" data-md-color-scheme="slate" data-md-color-primary="indigo" data-md-color-accent="indigo"  aria-label="Светлая тема"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Светлая тема" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      
+      
+        <label class="md-header__button md-icon" for="__search">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        </label>
+        <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Поиск" placeholder="Поиск" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Поиск">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Очистить" aria-label="Очистить" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Инициализация поиска
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+      
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+
+<nav class="md-nav md-nav--primary" aria-label="Навигация" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../.." title="Теорвер — банк задач" class="md-nav__button md-logo" aria-label="Теорвер — банк задач" data-md-component="logo">
+      
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a3 3 0 0 0 3-3 3 3 0 0 0-3-3 3 3 0 0 0-3 3 3 3 0 0 0 3 3m0 3.54C9.64 9.35 6.5 8 3 8v11c3.5 0 6.64 1.35 9 3.54 2.36-2.19 5.5-3.54 9-3.54V8c-3.5 0-6.64 1.35-9 3.54"/></svg>
+
+    </a>
+    Теорвер — банк задач
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../.." class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    О банке
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 1
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 1
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p01/sobytiya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    События
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p01/kombinatorika/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Комбинаторика
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p01/uslovnaya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Условная вероятность
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p01/nezavisimost/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Независимость
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p01/bayes/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Полная вероятность и формула Байеса
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 2
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 2
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p02/momenty-vychislenie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычисление моментов Д.С.В.
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p02/momenty-svoystva/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Свойства моментов Д.С.В.
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p02/bolshie-chisla/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задачи на большие числа
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_4" >
+        
+          
+          <label class="md-nav__link" for="__nav_4" id="__nav_4_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 3
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_4_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_4">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 3
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p03/padenie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Падение объекта в область
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p03/razbienie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задачи на разбиение объекта
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p03/vstrecha/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Задача о встрече и вариации
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p03/fizika/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Физические задачи
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p03/geom-prochee/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Прочие задачи на геометрическую вероятность
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_5" >
+        
+          
+          <label class="md-nav__link" for="__nav_5" id="__nav_5_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 4
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_5_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_5">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 4
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p04/ispolzovanie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Использование известных дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p04/harakteristiki/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычисление характеристик известных дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p04/svoystva-raspredeleniy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Свойства известных дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p04/vyvod/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вывод новых дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p04/potok/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Простейший поток событий
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_6" >
+        
+          
+          <label class="md-nav__link" for="__nav_6" id="__nav_6_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 5
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_6_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_6">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 5
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-raskrytie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Раскрытие закрытого вида
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-summy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Преобразования ПФ: сдвиги, растяжения и суммы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-kompoziciya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Преобразования ПФ: композиция
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-momenty/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вычисления моментов в ПФ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-izvestnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ПФ известных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-predely/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Пределы в ПФ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p05/pgf-prochee/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Прочее про ПФ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_7" >
+        
+          
+          <label class="md-nav__link" for="__nav_7" id="__nav_7_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 7
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_7_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_7">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 7
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p07/raspredelenie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Функция распределения и плотность
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p07/monotonnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Монотонные преобразования
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p07/nemonotonnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Немонотонные преобразования
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p07/summy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Суммы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p07/diskretnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дискретные преобразования
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_8" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_8" id="__nav_8_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 8
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_8_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_8">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 8
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../ravnomernoe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Равномерное
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../eksponencialnoe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Экспоненциальное и гамма
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+    
+  
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      
+      <input class="md-nav__toggle md-toggle" type="checkbox" id="__toc">
+      
+      
+        
+      
+      
+      <a href="./" class="md-nav__link md-nav__link--active">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Нормальное
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../koshi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Коши
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../lognormalnoe/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Логнормальное
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_9" >
+        
+          
+          <label class="md-nav__link" for="__nav_9" id="__nav_9_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 9
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_9_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_9">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 9
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/diskretnye-vektory/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Дискретные случайные векторы
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/sovmestnye-plotnosti/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Совместные плотности и независимость
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/uslovnye-raspredeleniya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Условные распределения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/preobrazovaniya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Преобразования случайных векторов
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/neravenstva/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Вероятностные неравенства
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p09/zbc-cpt/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    ЗБЧ и ЦПТ
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_10" >
+        
+          
+          <label class="md-nav__link" for="__nav_10" id="__nav_10_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 10
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_10_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_10">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 10
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p10/momenty-diskretnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Моменты дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p10/momenty-nepreryvnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Моменты непрерывных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p10/momenty-preobrazovaniy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Моменты преобразований и комбинаций
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p10/kovariaciya-korrelyaciya/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Ковариация и корреляция
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p10/uslovnye-momenty/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Условные моменты
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_11" >
+        
+          
+          <label class="md-nav__link" for="__nav_11" id="__nav_11_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Практика 11
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_11_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_11">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Практика 11
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/diskretnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Характеристические функции дискретных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/nepreryvnye/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Характеристические функции непрерывных распределений
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/preobrazovaniya-summy/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Линейные преобразования и суммы независимых
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/vosstanovlenie/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Восстановление распределения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/momenty/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Моменты через характеристическую функцию
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../p11/predely/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Предельные распределения
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+    
+      
+        
+        
+      
+    
+    
+    <li class="md-nav__item md-nav__item--section md-nav__item--nested">
+      
+        
+        
+          
+        
+        <input class="md-nav__toggle md-toggle md-toggle--indeterminate" type="checkbox" id="__nav_12" >
+        
+          
+          <label class="md-nav__link" for="__nav_12" id="__nav_12_label" tabindex="">
+            
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольные
+  
+
+    
+  </span>
+  
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_12_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_12">
+            <span class="md-nav__icon md-icon"></span>
+            
+  
+    Контрольные
+  
+
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2022-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 1 y2022
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2023-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 1 y2023
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2025-1/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 1 y2025
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2022-2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 2 y2022
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2023-2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 2 y2023
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/y2025-2/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Контрольная 2 y2025
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../controls/dopsyashi/" class="md-nav__link">
+        
+  
+  
+  <span class="md-ellipsis">
+    
+  
+    Допсяши
+  
+
+    
+  </span>
+  
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Содержание">
+  
+  
+  
+    
+  
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+            <div class="md-content" data-md-component="content">
+              
+              <article class="md-content__inner md-typeset">
+                
+                  
+
+
+
+<div id="mkdocs-encrypted-content" style="display:none">8qxVmqQ1dldp9pTQDitBwg==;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</div>
+<div id="mkdocs-decrypted-content" style="display:none">
+    <form id="mkdocs-decrypt-form" class="md-content__inner md-typeset">
+        <h1>This content is protected with AES encryption. </h1>
+        <p>Contact your administrator for access to this page.</p>
+        <input class="md-input" type="password" id="mkdocs-content-password" placeholder="Password">
+        
+        <p id="mkdocs-decrypt-msg"></p>
+    </form>
+</div>
+
+<script type="text/javascript">
+var encryptcontent_id = "encryptcontent_1";
+var encryptcontent_path = "teorver-bank-site/p08/normalnoe/";
+var decryption_failure_message = "Invalid password.";
+var encryptcontent_keystore = ["TEDpxfFqX3bf0JfX8IRxGA==;jmUk4oxT3bH504lY4Yip41IXqF8Cz2HqUBUjm683ppEkXgk6mzcc72Y1B3zu/Lqos1SFFsNhln15TTuIoK6TntuhN4Wz3xKMnpUhzw5o1Wzyt9WPI7TRp67Tp3bU9n5F;LUG/Li0n2V4uu5ivlOhf3A=="];
+var encryptcontent_obfuscate = 0;
+
+const encryptcontent_event = new Event("encryptcontent_event");
+var encryptcontent_done = false;
+</script>
+<script type="module">
+if (!window.hasOwnProperty("init_decryptor")) {
+    import("../../assets/javascripts/decrypt-contents.js");
+} else {
+    init_decryptor();
+}
+</script>
+
+
+
+
+
+
+
+
+
+
+
+
+                
+              </article>
+            </div>
+          
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+          <button type="button" class="md-top md-icon" data-md-component="top" hidden>
+  
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>
+  К началу
+</button>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    
+      
+      
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "content.code.copy", "toc.follow"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "\u0421\u043a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u043d\u043e \u0432 \u0431\u0443\u0444\u0435\u0440", "clipboard.copy": "\u041a\u043e\u043f\u0438\u0440\u043e\u0432\u0430\u0442\u044c \u0432 \u0431\u0443\u0444\u0435\u0440", "search.result.more.one": "\u0415\u0449\u0451 1 \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.more.other": "\u0415\u0449\u0451 # \u043d\u0430 \u044d\u0442\u043e\u0439 \u0441\u0442\u0440\u0430\u043d\u0438\u0446\u0435", "search.result.none": "\u0421\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439 \u043d\u0435 \u043d\u0430\u0439\u0434\u0435\u043d\u043e", "search.result.one": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e 1 \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0435", "search.result.other": "\u041d\u0430\u0439\u0434\u0435\u043d\u043e \u0441\u043e\u0432\u043f\u0430\u0434\u0435\u043d\u0438\u0439: #", "search.result.placeholder": "\u041d\u0430\u0447\u043d\u0438\u0442\u0435 \u043f\u0435\u0447\u0430\u0442\u0430\u0442\u044c \u0434\u043b\u044f \u043f\u043e\u0438\u0441\u043a\u0430", "search.result.term.missing": "\u041e\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442", "select.version": "\u0412\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0432\u0435\u0440\u0441\u0438\u044e"}, "version": null}</script>
+    
+    
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
+      
+        <script src="../../javascripts/katex.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/katex.min.js"></script>
+      
+        <script src="https://unpkg.com/katex@0/dist/contrib/auto-render.min.js"></script>
+      
+    
+  </body>
+</html>
